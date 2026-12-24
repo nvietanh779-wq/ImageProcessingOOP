@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-processing-oop"
+version = "1.0.0"
+description = "Object-Oriented Digital Image Processing Application (Convolution, Edge Detection, Morphology, Decorator & Pipeline Patterns, MVC)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+pillow = ["Pillow>=10.0.0"]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+imgproc = "main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

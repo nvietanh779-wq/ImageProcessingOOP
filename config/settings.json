@@ -1,0 +1,19 @@
+{
+  "app_name": "OOP Digital Image Processor",
+  "version": "1.0.0",
+  "default_border_mode": "clamp",
+  "default_gaussian": {
+    "kernel_size": 5,
+    "sigma": 1.2
+  },
+  "default_canny": {
+    "low_threshold": 30.0,
+    "high_threshold": 90.0,
+    "sigma": 1.0
+  },
+  "default_morphology": {
+    "kernel_size": 3,
+    "shape": "square"
+  },
+  "enable_timing_log": true
+}
